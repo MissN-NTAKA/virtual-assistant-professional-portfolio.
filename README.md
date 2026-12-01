@@ -49,5 +49,5 @@ I am continuously developing my skills in virtual assistance, digital productivi
 
 For professional enquiries and remote work opportunities, please connect with me through LinkedIn.
 https://www.linkedin.com/in/nomvelo-ntaka-com/
-[Insert your LinkedIn profile URL here]# virtual-assistant-professional-portfolio.
+ irtual-assistant-professional-portfolio.
 A collection of practical projects demonstrating Virtual Assistant, Executive Assistance and Business Operations skills.

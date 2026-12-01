@@ -49,6 +49,5 @@ I am continuously developing my skills in virtual assistance, digital productivi
 
 EMAIL:missn.ntaka@gmail.com
 
-For professional enquiries and remote work opportunities, please connect with me through LinkedIn.
-https://www.linkedin.com/in/nomvelo-ntaka-com/Virtual-assistant-professional-portfolio.
+For professional enquiries and remote work opportunities, please connect with me through LinkedIn [https://www.linkedin.com/in/nomvelo-ntaka-com] Virtual-assistant-professional-portfolio.
 A collection of practical projects demonstrating Virtual Assistant, Executive Assistance and Business Operations skills.

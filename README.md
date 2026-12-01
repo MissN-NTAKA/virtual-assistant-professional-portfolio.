@@ -46,8 +46,9 @@ This repository showcases practical projects designed to demonstrate my administ
 I am continuously developing my skills in virtual assistance, digital productivity, business administration and remote collaboration.
 
 ## Contact
-EMAIL: missn.ntaka@gmail.com
+
+EMAIL:missn.ntaka@gmail.com
+
 For professional enquiries and remote work opportunities, please connect with me through LinkedIn.
-https://www.linkedin.com/in/nomvelo-ntaka-com/
- Virtual-assistant-professional-portfolio.
+https://www.linkedin.com/in/nomvelo-ntaka-com/Virtual-assistant-professional-portfolio.
 A collection of practical projects demonstrating Virtual Assistant, Executive Assistance and Business Operations skills.
